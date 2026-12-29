@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Print Prime</title>
+<meta name="claude:search" content="Portfolio website in Uzbek for Print Prime, a video editor and graphic designer. A studio-style page in turquoise, deep indigo and pale mint where a small video inside the headline grows to a full-screen showreel with a clickable editing timeline, followed by a photo grid of logos, posts and posters, a draggable 3D ring of Reels covers, services and contacts.">
+<meta name="description" content="Print Prime, video montajor va grafik dizayner portfoliosi: reklama roliklari, Reels, logo, poster va ijtimoiy tarmoq dizayni.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@300..700&display=swap">
+<link rel="icon" href="logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#ishlar">Ishlarga o‘tish</a>
+<nav aria-label="Asosiy menyu"><a href="#bosh" class="logo"><img src="logo-row.svg" alt="Print Prime" width="1010" height="278"></a><div><a href="#ishlar">Ishlar</a><a href="#xizmatlar">Xizmatlar</a><a href="#aloqa">Aloqa</a></div></nav>
+
+<header id="bosh">
+  <div class="stage">
+    <h1><span class="ln a"><span>Video</span> <span>montajor</span></span><span class="ln b"><i class="slot" id="slot"></i> va</span><span class="ln c">dizayner <i class="pic"><img src="img/071.webp" alt=""></i></span></h1>
+    <div class="lead"><p>Reklama roligi, Reels, logo va poster. G‘oyadan tayyor faylgacha bitta odam bilan ishlaysiz.</p><a class="btn" href="#ishlar">Ishlarni ko‘rish</a></div>
+    <div class="reel" id="reel">
+      <video id="rv" poster="video/reel.jpg" autoplay muted loop playsinline aria-label="Print Prime ishlaridan showreel"></video>
+      <div class="hud"><div class="row"><b>Showreel</b><span id="tc">00:00:00</span><button id="pp">To‘xtatish</button></div><div class="track" id="track"><i id="head"></i></div></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="ishlar">
+  <div class="top"><h2>Tanlangan ishlar</h2><div class="filter" role="group" aria-label="Ish turi"><button data-f="all" aria-pressed="true">Hammasi</button><button data-f="logo" aria-pressed="false">Logo</button><button data-f="post" aria-pressed="false">Postlar</button><button data-f="bosma" aria-pressed="false">Bosma</button></div></div>
+  <div class="cols" id="cols"></div>
+  <p class="more"><a class="btn" href="https://t.me/Abdusalomov_Mr">Barcha ishlar Telegram kanalda</a></p>
+</section>
+
+<section id="reels" aria-label="Reels muqovalari">
+  <h2>Reels muqovalari</h2>
+  <div class="ring" id="ringbox" tabindex="0" role="group" aria-label="Aylanadigan galereya, chap va o‘ng tugmalar bilan buriladi"><div id="ring"></div></div>
+  <div class="foot"><p>Step Up Consulting uchun bir uslubda qilingan muqovalar. Halqani surib aylantiring.</p><div><button id="prev" aria-label="Oldingisi">←</button><button id="next" aria-label="Keyingisi">→</button></div></div>
+</section>
+
+<section id="xizmatlar">
+  <h2>Xizmatlar</h2>
+  <ul id="serv">
+    <li><b>Logo va brend</b><span>Belgi, ranglar va buyumlarda ko‘rinishi</span><img src="img/086.webp" alt="" loading="lazy"></li>
+    <li><b>Post va karusel</b><span>Instagram va Telegram uchun</span><img src="img/071.webp" alt="" loading="lazy"></li>
+    <li><b>Reklama dizayni</b><span>Taom, mahsulot va xizmatlar uchun</span><img src="img/054.webp" alt="" loading="lazy"></li>
+    <li><b>Poster va banner</b><span>Poster, roll-up, vizitka</span><img src="img/139.webp" alt="" loading="lazy"></li>
+    <li><b>Reels va video</b><span>Montaj, titr va muqova</span><img src="img/114.webp" alt="" loading="lazy"></li>
+    <li><b>YouTube montaj</b><span>Uzun videolar, rang va ovoz</span><img src="img/067.webp" alt="" loading="lazy"></li>
+  </ul>
+  <div class="steps"><h3>Ish tartibi</h3><ol><li><b>Suhbat</b>Maqsad, muddat va narxni kelishamiz.</li><li><b>Birinchi variant</b>Qoralama montaj yoki eskizni ko‘rasiz.</li><li><b>Tuzatish</b>Fikringiz bo‘yicha o‘zgartiraman.</li><li><b>Topshirish</b>Tayyor fayllar har bir platforma uchun.</li></ol></div>
+</section>
+</main>
+
+<footer id="aloqa">
+  <div class="bye"><h2>Keling, birga ishlaymiz</h2><img src="logo.svg" alt="Print Prime" width="418" height="416"></div>
+  <div class="contact"><a href="https://t.me/Abdusalomov_Mirjalol"><span>Telegram</span>@Abdusalomov_Mirjalol</a><a href="https://www.instagram.com/abdusalomov_mirjalol_/"><span>Instagram</span>@abdusalomov_mirjalol_</a><a href="tel:+998333660555"><span>Telefon</span>+998 33 366 05 55</a></div>
+  <p class="credit"><span>Print Prime, Mirjalol Abdusalomov</span><span>Video montaj va dizayn, Toshkent</span></p>
+</footer>
+
+<div id="float" aria-hidden="true"></div>
+<dialog id="view" aria-labelledby="vt"><div id="vm"></div><div class="info"><h3 id="vt"></h3><p id="vd"></p><div class="vn" id="vn"><button id="vp" aria-label="Oldingi rasm">←</button><button id="vf" aria-label="Keyingi rasm">→</button><span id="vc" aria-live="polite"></span></div><button id="close">Yopish</button></div></dialog>
+<script src="main.js"></script>
+</body>
+</html>
